@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SPT | Sistema de Processamento de Transações</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="progress-bar" id="progressBar"></div>
+
+<div class="background">
+    <div class="orb orb1"></div>
+    <div class="orb orb2"></div>
+    <div class="orb orb3"></div>
+    <div class="grid-bg"></div>
+</div>
+
+<header class="hero" id="inicio">
+    <nav class="navbar">
+        <div class="logo">
+            <h2>SPT</h2>
+            <span>Agenor Neto</span>
+        </div>
+
+        <ul>
+            <li><a href="#resumo">Resumo</a></li>
+            <li><a href="#arquitetura">Arquitetura</a></li>
+            <li><a href="#aprofundamento">Estudo</a></li>
+            <li><a href="#loja">Loja</a></li>
+            <li><a href="#dashboard">Dashboard</a></li>
+            <li><a href="#quiz">Quiz</a></li>
+        </ul>
+
+        <button id="themeBtn">☀️</button>
+    </nav>
+
+    <section class="hero-content reveal">
+        <p class="tag">Introdução a Sistemas de Informação</p>
+
+        <h1>Sistema de Processamento de Transações</h1>
+
+        <p class="subtitle">
+            Um site interativo para estudar como um SPT registra, processa,
+            atualiza e controla transações em uma organização.
+        </p>
+
+        <div class="buttons">
+            <a href="#resumo" class="btn primary">Começar estudo</a>
+            <a href="#loja" class="btn secondary">Testar simulação</a>
+        </div>
+
+        <div class="student">
+            Trabalho desenvolvido por <strong>Agenor Neto</strong>
+        </div>
+    </section>
+</header>
+
+<main>
+
+<section class="section reveal" id="resumo">
+    <div class="title">
+        <span>01</span>
+        <h2>Resumo acadêmico</h2>
+    </div>
+
+    <div class="content-box">
+        <p>
+            O Sistema de Processamento de Transações, conhecido como SPT, é um sistema de informação
+            utilizado para registrar e processar operações rotineiras de uma organização. Essas operações
+            são chamadas de transações, pois representam eventos importantes do dia a dia, como vendas,
+            pagamentos, matrículas, compras, saques bancários e movimentações de estoque.
+        </p>
+
+        <p>
+            O SPT atua principalmente no nível operacional da empresa. Sua função é garantir que os dados
+            sejam coletados, processados, armazenados e atualizados com rapidez, segurança, precisão e
+            confiabilidade.
+        </p>
+
+        <p>
+            Em uma loja, por exemplo, o SPT registra os produtos comprados, calcula o valor total,
+            verifica o pagamento, atualiza o estoque e gera um comprovante para o cliente.
+        </p>
+    </div>
+</section>
+
+<section class="section reveal">
+    <div class="metrics">
+        <div>
+            <strong data-count="342">0</strong>
+            <p>Transações simuladas</p>
+        </div>
+
+        <div>
+            <strong data-count="98">0</strong>
+            <p>% estoque atualizado</p>
+        </div>
+
+        <div>
+            <strong data-count="5">0</strong>
+            <p>Etapas principais</p>
+        </div>
+
+        <div>
+            <strong data-count="50">0</strong>
+            <p>Perguntas no quiz</p>
+        </div>
+    </div>
+</section>
+
+<section class="section reveal" id="arquitetura">
+    <div class="title">
+        <span>02</span>
+        <h2>Arquitetura do SPT</h2>
+    </div>
+
+    <div class="architecture">
+        <div class="arch-box">Usuário</div>
+        <div class="arch-arrow">→</div>
+        <div class="arch-box">Interface</div>
+        <div class="arch-arrow">→</div>
+        <div class="arch-box">Processamento</div>
+        <div class="arch-arrow">→</div>
+        <div class="arch-box">Banco de Dados</div>
+        <div class="arch-arrow">→</div>
+        <div class="arch-box">Saída</div>
+    </div>
+
+    <div class="cards margin-top">
+        <div class="card">
+            <div class="icon">👤</div>
+            <h3>Usuário</h3>
+            <p>Cliente, funcionário ou atendente que inicia a transação.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🖥️</div>
+            <h3>Interface</h3>
+            <p>Tela onde os dados são inseridos, como caixa, app ou site.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">⚙️</div>
+            <h3>Processamento</h3>
+            <p>Valida dados, calcula valores e confirma a operação.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🗄️</div>
+            <h3>Banco de Dados</h3>
+            <p>Armazena registros para consultas, relatórios e controle.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section reveal">
+    <div class="title">
+        <span>03</span>
+        <h2>Funcionamento do SPT</h2>
+    </div>
+
+    <div class="timeline">
+        <div class="step">
+            <span>1</span>
+            <h3>Coleta de dados</h3>
+            <p>O sistema recebe dados como produto, quantidade, preço e cliente.</p>
+        </div>
+
+        <div class="step">
+            <span>2</span>
+            <h3>Entrada</h3>
+            <p>As informações são inseridas no sistema.</p>
+        </div>
+
+        <div class="step">
+            <span>3</span>
+            <h3>Processamento</h3>
+            <p>O sistema calcula, valida e verifica estoque.</p>
+        </div>
+
+        <div class="step">
+            <span>4</span>
+            <h3>Atualização</h3>
+            <p>Estoque, caixa e banco de dados são atualizados.</p>
+        </div>
+
+        <div class="step">
+            <span>5</span>
+            <h3>Saída</h3>
+            <p>São gerados comprovantes, notas fiscais e relatórios.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section reveal" id="aprofundamento">
+    <div class="title">
+        <span>04</span>
+        <h2>Estudo aprofundado sobre SPT</h2>
+    </div>
+
+    <div class="study-grid">
+        <div class="study-card">
+            <h3>Por que o SPT é importante?</h3>
+            <p>
+                O SPT é importante porque controla as operações básicas de uma organização.
+                Sem ele, vendas, pagamentos, matrículas, saques e controle de estoque seriam
+                lentos, manuais e mais sujeitos a erros.
+            </p>
+        </div>
+
+        <div class="study-card">
+            <h3>Onde ele aparece?</h3>
+            <p>
+                Ele aparece em caixas de supermercado, sistemas bancários, lojas virtuais,
+                farmácias, escolas, faculdades, sistemas de estoque e aplicativos de pagamento.
+            </p>
+        </div>
+
+        <div class="study-card">
+            <h3>O que ele garante?</h3>
+            <p>
+                Um bom SPT garante rapidez, precisão, segurança, confiabilidade,
+                disponibilidade e integridade dos dados processados.
+            </p>
+        </div>
+
+        <div class="study-card">
+            <h3>Qual seu nível na empresa?</h3>
+            <p>
+                O SPT está no nível operacional, pois trabalha diretamente com atividades
+                do dia a dia e com registros frequentes da organização.
+            </p>
+        </div>
+
+        <div class="study-card">
+            <h3>Qual a relação com banco de dados?</h3>
+            <p>
+                O banco de dados armazena as transações realizadas. Isso permite consultar
+                vendas, emitir relatórios, controlar estoque e manter histórico das operações.
+            </p>
+        </div>
+
+        <div class="study-card">
+            <h3>Como ajuda outros sistemas?</h3>
+            <p>
+                Os dados registrados pelo SPT podem ser usados por sistemas gerenciais,
+                relatórios administrativos, dashboards e sistemas de apoio à decisão.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section class="section reveal">
+    <div class="title">
+        <span>05</span>
+        <h2>Tipos de processamento</h2>
+    </div>
+
+    <div class="types">
+        <div class="type-card">
+            <h3>Processamento em lote</h3>
+            <p>
+                Os dados são acumulados durante um período e processados juntos depois.
+                É usado quando não há necessidade de resposta imediata.
+            </p>
+            <ul>
+                <li>Folha de pagamento</li>
+                <li>Boletos</li>
+                <li>Relatórios mensais</li>
+                <li>Notas escolares</li>
+            </ul>
+        </div>
+
+        <div class="type-card">
+            <h3>Processamento online</h3>
+            <p>
+                Os dados são processados imediatamente, no momento em que a transação acontece.
+                É usado quando a resposta precisa ser rápida.
+            </p>
+            <ul>
+                <li>PIX</li>
+                <li>Cartão de crédito</li>
+                <li>Compras online</li>
+                <li>Saque bancário</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section class="section reveal" id="loja">
+    <div class="title">
+        <span>06</span>
+        <h2>Loja simulada com SPT</h2>
+    </div>
+
+    <div class="store-layout">
+
+        <div class="store-products">
+            <div class="store-header">
+                <div>
+                    <h3>Loja TechWear</h3>
+                    <p>Escolha produtos e veja o SPT funcionando em tempo real.</p>
+                </div>
+                <span class="status-online">Sistema online</span>
+            </div>
+
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-img">👖</div>
+                    <h4>Calça Jeans</h4>
+                    <p>R$ 200,00</p>
+                    <span>Estoque: <b id="stock-1">12</b></span>
+                    <button onclick="adicionarCarrinho(1)">Adicionar ao carrinho</button>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-img">🧦</div>
+                    <h4>Meia Casual</h4>
+                    <p>R$ 20,00</p>
+                    <span>Estoque: <b id="stock-2">35</b></span>
+                    <button onclick="adicionarCarrinho(2)">Adicionar ao carrinho</button>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-img">👕</div>
+                    <h4>Camisa Básica</h4>
+                    <p>R$ 80,00</p>
+                    <span>Estoque: <b id="stock-3">18</b></span>
+                    <button onclick="adicionarCarrinho(3)">Adicionar ao carrinho</button>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-img">👟</div>
+                    <h4>Tênis Urbano</h4>
+                    <p>R$ 150,00</p>
+                    <span>Estoque: <b id="stock-4">7</b></span>
+                    <button onclick="adicionarCarrinho(4)">Adicionar ao carrinho</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="checkout">
+            <h3>Caixa SPT</h3>
+
+            <div id="cartItems" class="cart-items">
+                <p class="empty-cart">Carrinho vazio.</p>
+            </div>
+
+            <div class="checkout-info">
+                <div>
+                    <span>Total da compra</span>
+                    <strong id="cartTotal">R$ 0,00</strong>
+                </div>
+
+                <label>Pagamento recebido</label>
+                <input type="number" id="paymentValue" value="250" min="0">
+
+                <button onclick="finalizarCompra()">Finalizar transação</button>
+                <button class="clear-btn" onclick="limparCarrinho()">Limpar carrinho</button>
+            </div>
+        </div>
+
+        <div class="receipt">
+            <h3>Comprovante do SPT</h3>
+            <div id="receiptOutput">
+                Aguardando uma transação...
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="section reveal" id="dashboard">
+    <div class="title">
+        <span>07</span>
+        <h2>Dashboard operacional</h2>
+    </div>
+
+    <div class="dashboard">
+        <div class="dash-header">
+            <div>
+                <h3>Painel SPT — Loja TechWear</h3>
+                <p>Indicadores atualizados conforme as transações simuladas.</p>
+            </div>
+            <span>Sistema ativo</span>
+        </div>
+
+        <div class="dash-grid">
+            <div>
+                <p>Vendas concluídas</p>
+                <strong id="dashSales">0</strong>
+            </div>
+
+            <div>
+                <p>Faturamento</p>
+                <strong id="dashRevenue">R$ 0</strong>
+            </div>
+
+            <div>
+                <p>Itens vendidos</p>
+                <strong id="dashItems">0</strong>
+            </div>
+
+            <div>
+                <p>Estoque total</p>
+                <strong id="dashStock">72</strong>
+            </div>
+        </div>
+
+        <div class="dash-panels">
+            <div class="mini-panel">
+                <h4>Últimas transações</h4>
+                <div id="transactionsList">
+                    <p class="muted">Nenhuma transação registrada ainda.</p>
+                </div>
+            </div>
+
+            <div class="mini-panel">
+                <h4>Estoque atual</h4>
+                <div id="stockPanel" class="stock-panel"></div>
+            </div>
+        </div>
+
+        <div class="loading-line"><span></span></div>
+    </div>
+</section>
+
+<section class="section reveal">
+    <div class="title">
+        <span>08</span>
+        <h2>Fluxograma visual</h2>
+    </div>
+
+    <div class="flow">
+        <div>Coleta</div>
+        <span>→</span>
+        <div>Entrada</div>
+        <span>→</span>
+        <div>Processamento</div>
+        <span>→</span>
+        <div>Atualização</div>
+        <span>→</span>
+        <div>Saída</div>
+    </div>
+</section>
+
+<section class="section reveal">
+    <div class="title">
+        <span>09</span>
+        <h2>Glossário rápido</h2>
+    </div>
+
+    <div class="glossary">
+        <details>
+            <summary>Transação</summary>
+            <p>Operação registrada pelo sistema, como venda, pagamento ou matrícula.</p>
+        </details>
+
+        <details>
+            <summary>Banco de Dados</summary>
+            <p>Local onde os dados são armazenados de forma organizada.</p>
+        </details>
+
+        <details>
+            <summary>Processamento em lote</summary>
+            <p>Processamento feito depois, com vários dados juntos.</p>
+        </details>
+
+        <details>
+            <summary>Processamento online</summary>
+            <p>Processamento imediato, realizado no momento da transação.</p>
+        </details>
+
+        <details>
+            <summary>Saída</summary>
+            <p>Resultado gerado pelo sistema, como comprovante, nota fiscal ou relatório.</p>
+        </details>
+    </div>
+</section>
+
+<section class="section reveal" id="quiz">
+    <div class="title">
+        <span>10</span>
+        <h2>Quiz aleatório de revisão</h2>
+    </div>
+
+    <div class="quiz">
+        <div class="quiz-top">
+            <div>
+                <h3>Teste seus conhecimentos</h3>
+                <p>
+                    As perguntas são sorteadas automaticamente. Ao recarregar a página,
+                    o quiz muda.
+                </p>
+            </div>
+
+            <div class="score-box">
+                Pontuação: <strong id="score">0</strong>/<span id="totalQuestions">0</span>
+            </div>
+        </div>
+
+        <div id="quizContainer"></div>
+
+        <button class="new-quiz-btn" onclick="novoQuiz()">Gerar novas perguntas</button>
+    </div>
+</section>
+
+<section class="section reveal">
+    <div class="title">
+        <span>11</span>
+        <h2>Conclusão</h2>
+    </div>
+
+    <div class="content-box conclusion">
+        <p>
+            O SPT é essencial para o funcionamento das organizações porque garante que as atividades
+            operacionais sejam registradas, processadas e armazenadas com segurança. Ele está presente
+            em bancos, supermercados, lojas online, escolas, faculdades e praticamente qualquer instituição
+            que precise controlar transações diárias.
+        </p>
+
+        <p>
+            Compreender o SPT é importante para estudantes de Sistemas de Informação, pois ele representa
+            a base de muitos sistemas empresariais modernos.
+        </p>
+    </div>
+</section>
+
+</main>
+
+<footer>
+    <p>Trabalho de Introdução a Sistemas de Informação</p>
+    <strong>Agenor Neto</strong>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
